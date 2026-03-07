@@ -25,7 +25,7 @@ donde:
 ---
 
 # Algoritmo A#
-![Diagra de Flujo](images/a_star_algo.png)
+![Diagra de Flujo](images/a_star_algo.PNG)
 
 # 2. Definición de heurística admisible
 
