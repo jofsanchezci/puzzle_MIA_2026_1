@@ -147,7 +147,7 @@ h(n) = suma de las distancias Manhattan de cada ficha.
 
 Fórmula:
 
-h(n) = Σ |x_i - x_i*| + |y_i - y_i*|
+$h(n) = Σ |x_i - x_i*| + |y_i - y_i*|$
 
 Esta heurística mide cuántos movimientos mínimos necesita cada ficha para llegar a su posición final.
 
@@ -159,7 +159,7 @@ También es **admisible**.
 
 Si una heurística es admisible:
 
-f(n) = g(n) + h(n)
+$f(n) = g(n) + h(n)$
 
 no subestimará el costo real del camino completo.
 
@@ -173,7 +173,7 @@ Existe una propiedad más fuerte llamada **heurística consistente o monótona**
 
 Se define como:
 
-h(n) ≤ c(n,n') + h(n')
+$h(n) ≤ c(n,n') + h(n')$
 
 donde:
 
